@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inventory Management Dashboard</title>
+
+    <!-- Google Font -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- External CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+
+                <i class="fa-solid fa-boxes-stacked"></i>
+
+                <h2>Inventory</h2>
+
+            </div>
+
+            <ul>
+
+                <li><a href="#dashboard"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+
+                <li><a href="#products"><i class="fa-solid fa-box"></i> Products</a></li>
+
+                <li><a href="#categories"><i class="fa-solid fa-layer-group"></i> Categories</a></li>
+
+                <li><a href="#suppliers"><i class="fa-solid fa-truck"></i> Suppliers</a></li>
+
+                <li><a href="#customers"><i class="fa-solid fa-users"></i> Customers</a></li>
+
+                <li><a href="#orders"><i class="fa-solid fa-cart-shopping"></i> Orders</a></li>
+
+                <li><a href="#reports"><i class="fa-solid fa-chart-line"></i> Reports</a></li>
+
+                <li><a href="#settings"><i class="fa-solid fa-gear"></i> Settings</a></li>
+
+            </ul>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+            <!-- Top Navbar -->
+
+            <header class="topbar">
+
+                <h1>Inventory Management Dashboard</h1>
+
+                <div class="top-icons">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <i class="fa-solid fa-bell"></i>
+
+                    <i class="fa-solid fa-user"></i>
+
+                </div>
+
+            </header>
+
+            <!-- Dashboard -->
+
+            <section id="dashboard">
+
+                <h2>Dashboard Overview</h2>
+
+                <div class="cards">
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-box"></i>
+
+                        <h3>Total Products</h3>
+
+                        <p>1,250</p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        <h3>Orders</h3>
+
+                        <p>320</p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-users"></i>
+
+                        <h3>Customers</h3>
+
+                        <p>540</p>
+
+                    </div>
+
+                    <div class="card">
+
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                        <h3>Revenue</h3>
+
+                        <p>₹8,45,000</p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Products -->
+
+            <section id="products">
+
+    <div class="section-header">
+
+        <h2>Products</h2>
+
+        <button class="add-btn">
+            <i class="fa-solid fa-plus"></i> Add Product
+        </button>
+
+    </div>
+
+    <div class="toolbar">
+
+        <input type="text" placeholder="Search Product...">
+
+    </div>
+
+    <table>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Product</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th>Status</th>
+            <th>Actions</th>
+
+        </tr>
+
+        <tr>
+
+            <td>P101</td>
+            <td>Laptop</td>
+            <td>Electronics</td>
+            <td>₹65,000</td>
+            <td>45</td>
+            <td><span class="available">Available</span></td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>P102</td>
+            <td>Keyboard</td>
+            <td>Accessories</td>
+            <td>₹1,200</td>
+            <td>15</td>
+            <td><span class="low-stock">Low Stock</span></td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>P103</td>
+            <td>Mouse</td>
+            <td>Accessories</td>
+            <td>₹750</td>
+            <td>0</td>
+            <td><span class="out-stock">Out of Stock</span></td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+
+            </section>
+            <!-- ================= Categories ================= -->
+
+<section id="categories">
+
+    <div class="section-header">
+
+        <h2>Categories</h2>
+
+        <button class="add-btn">
+            <i class="fa-solid fa-plus"></i> Add Category
+        </button>
+
+    </div>
+
+    <div class="toolbar">
+
+        <input type="text" placeholder="Search Category...">
+
+    </div>
+
+    <table>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Category Name</th>
+            <th>Total Products</th>
+            <th>Actions</th>
+
+        </tr>
+
+        <tr>
+
+            <td>C101</td>
+            <td>Electronics</td>
+            <td>120</td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>C102</td>
+            <td>Accessories</td>
+            <td>80</td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>C103</td>
+            <td>Furniture</td>
+            <td>35</td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- ================= Suppliers ================= -->
+
+<section id="suppliers">
+
+    <div class="section-header">
+
+        <h2>Suppliers</h2>
+
+        <button class="add-btn">
+            <i class="fa-solid fa-plus"></i> Add Supplier
+        </button>
+
+    </div>
+
+    <div class="toolbar">
+
+        <input type="text" placeholder="Search Supplier...">
+
+    </div>
+
+    <table>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Supplier Name</th>
+            <th>Phone</th>
+            <th>City</th>
+            <th>Actions</th>
+
+        </tr>
+
+        <tr>
+
+            <td>S101</td>
+            <td>ABC Traders</td>
+            <td>9876543210</td>
+            <td>Hyderabad</td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>S102</td>
+            <td>Global Tech</td>
+            <td>9988776655</td>
+            <td>Bengaluru</td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>S103</td>
+            <td>Prime Suppliers</td>
+            <td>9123456789</td>
+            <td>Chennai</td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+</section>
+<!-- ================= Customers ================= -->
+
+<section id="customers">
+
+    <div class="section-header">
+
+        <h2>Customers</h2>
+
+        <button class="add-btn">
+            <i class="fa-solid fa-user-plus"></i> Add Customer
+        </button>
+
+    </div>
+
+    <div class="toolbar">
+
+        <input type="text" placeholder="Search Customer...">
+
+    </div>
+
+    <table>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Name</th>
+            <th>Phone</th>
+            <th>Email</th>
+            <th>Actions</th>
+
+        </tr>
+
+        <tr>
+
+            <td>C001</td>
+            <td>Rahul Sharma</td>
+            <td>9876543210</td>
+            <td>rahul@gmail.com</td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>C002</td>
+            <td>Priya Reddy</td>
+            <td>9988776655</td>
+            <td>priya@gmail.com</td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>C003</td>
+            <td>Arjun Kumar</td>
+            <td>9123456789</td>
+            <td>arjun@gmail.com</td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- ================= Orders ================= -->
+
+<section id="orders">
+
+    <div class="section-header">
+
+        <h2>Orders</h2>
+
+        <button class="add-btn">
+            <i class="fa-solid fa-cart-plus"></i> New Order
+        </button>
+
+    </div>
+
+    <div class="toolbar">
+
+        <input type="text" placeholder="Search Order...">
+
+    </div>
+
+    <table>
+
+        <tr>
+
+            <th>Order ID</th>
+            <th>Customer</th>
+            <th>Date</th>
+            <th>Amount</th>
+            <th>Status</th>
+            <th>Actions</th>
+
+        </tr>
+
+        <tr>
+
+            <td>ORD101</td>
+            <td>Rahul Sharma</td>
+            <td>12-Jul-2026</td>
+            <td>₹65,000</td>
+            <td><span class="available">Completed</span></td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-eye"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>ORD102</td>
+            <td>Priya Reddy</td>
+            <td>13-Jul-2026</td>
+            <td>₹14,000</td>
+            <td><span class="low-stock">Pending</span></td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-eye"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+        <tr>
+
+            <td>ORD103</td>
+            <td>Arjun Kumar</td>
+            <td>14-Jul-2026</td>
+            <td>₹1,200</td>
+            <td><span class="available">Completed</span></td>
+
+            <td>
+
+                <button class="edit-btn">
+                    <i class="fa-solid fa-eye"></i>
+                </button>
+
+                <button class="delete-btn">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+</section>
+<!-- ================= Stock In ================= -->
+
+<section id="stockin">
+
+    <div class="section-header">
+
+        <h2>Stock In</h2>
+
+        <button class="add-btn">
+
+            <i class="fa-solid fa-plus"></i> Add Stock
+
+        </button>
+
+    </div>
+
+    <table>
+
+        <tr>
+
+            <th>Stock ID</th>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Supplier</th>
+            <th>Date</th>
+
+        </tr>
+
+        <tr>
+
+            <td>ST101</td>
+            <td>Laptop</td>
+            <td>20</td>
+            <td>ABC Traders</td>
+            <td>10-Jul-2026</td>
+
+        </tr>
+
+        <tr>
+
+            <td>ST102</td>
+            <td>Keyboard</td>
+            <td>100</td>
+            <td>Global Tech</td>
+            <td>11-Jul-2026</td>
+
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- ================= Stock Out ================= -->
+
+<section id="stockout">
+
+    <div class="section-header">
+
+        <h2>Stock Out</h2>
+
+        <button class="add-btn">
+
+            <i class="fa-solid fa-minus"></i> Record Sale
+
+        </button>
+
+    </div>
+
+    <table>
+
+        <tr>
+
+            <th>Sale ID</th>
+            <th>Product</th>
+            <th>Quantity</th>
+            <th>Customer</th>
+            <th>Date</th>
+
+        </tr>
+
+        <tr>
+
+            <td>SO101</td>
+            <td>Laptop</td>
+            <td>2</td>
+            <td>Rahul Sharma</td>
+            <td>12-Jul-2026</td>
+
+        </tr>
+
+        <tr>
+
+            <td>SO102</td>
+            <td>Mouse</td>
+            <td>5</td>
+            <td>Priya Reddy</td>
+            <td>13-Jul-2026</td>
+
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- ================= Reports ================= -->
+
+<section id="reports">
+
+    <h2>Reports</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <h3>Monthly Sales</h3>
+
+            <p>₹4.8L</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fa-solid fa-boxes-stacked"></i>
+
+            <h3>Stock Value</h3>
+
+            <p>₹12L</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fa-solid fa-arrow-trend-up"></i>
+
+            <h3>Growth</h3>
+
+            <p>18%</p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fa-solid fa-users"></i>
+
+            <h3>Customers</h3>
+
+            <p>540</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= Settings ================= -->
+
+<section id="settings">
+
+    <h2>Settings</h2>
+
+    <table>
+
+        <tr>
+
+            <th>Setting</th>
+
+            <th>Status</th>
+
+        </tr>
+
+        <tr>
+
+            <td>Email Notifications</td>
+
+            <td>Enabled</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Dark Mode</td>
+
+            <td>Disabled</td>
+
+        </tr>
+
+        <tr>
+
+            <td>Auto Backup</td>
+
+            <td>Enabled</td>
+
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- ================= Footer ================= -->
+
+<footer>
+
+    <p>© 2026 Inventory Management Dashboard | Designed by Saptharshi</p>
+
+</footer>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
